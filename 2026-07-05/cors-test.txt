@@ -1,0 +1,16 @@
+VULNERABLE: https://api-s1.savers.co.uk
+  access-control-allow-origin: https://api-s1.savers.co.uk
+VULNERABLE: https://api-s1.superdrug.com
+  access-control-allow-origin: https://api-s1.superdrug.com
+VULNERABLE: https://api.savers.co.uk
+  access-control-allow-origin: https://api.savers.co.uk
+VULNERABLE: https://api.superdrug.com
+  access-control-allow-origin: https://api.superdrug.com
+VULNERABLE: https://media-s1.savers.co.uk
+  access-control-allow-origin: https://media-s1.savers.co.uk
+VULNERABLE: https://media-s1.superdrug.com
+  access-control-allow-origin: https://media-s1.superdrug.com
+VULNERABLE: https://media.savers.co.uk
+  access-control-allow-origin: https://media.savers.co.uk
+VULNERABLE: https://media.superdrug.com
+  access-control-allow-origin: https://media.superdrug.com

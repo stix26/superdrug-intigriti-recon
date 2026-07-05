@@ -1,0 +1,171 @@
+--- Scanning: https://admin-uk.onlinedoctor.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://api-s1.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://api-s1.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://api.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://api.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://app.pharmacy.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://app.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://app.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://appsd.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://appsv.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://appt-uat.healthclinics.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://appt.healthclinics.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://campaign.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://campaign.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://community.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://consent.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://e.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://ecom-data.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://ecom-data.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://gp11022025-api.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://gp11022025.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://hb.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://healthclinics.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://img.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://innovation.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://m.email.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://m.email.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://media-s1.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://media-s1.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://media.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://media.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.booking.healthclinics.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.dev-marketplace.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.email.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.email.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.healthclinics.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.marketplace.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.n3.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.onlinedoctor.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.orders.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mta-sts.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://onlinedoctor.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://onlinepharmacy.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://prod-cc.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://res.email.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://res.email.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://smpartnersd.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://t.email.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://t.email.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://videogp-api.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://videogp.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www-s1.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www-s1.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.savers.co.uk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.superdrug.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.superdrugmobile.com ---
+flag provided but not defined: -max-time
+
